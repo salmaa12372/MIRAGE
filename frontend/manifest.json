@@ -1,0 +1,1 @@
+{"name":"M.I.R.A.G.E. Explorer Assistant","short_name":"MIRAGE","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#EDF0E8","theme_color":"#397B78","description":"Cockpit, checklists, mission tracking and SOS tele-assistance for desert explorers.","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
